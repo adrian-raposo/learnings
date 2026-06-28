@@ -1,0 +1,16 @@
+site_name: Adrian's Learnings
+site_description: My docs-as-code learning journey
+
+theme:
+  name: material
+  palette:
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.suggest
+
+nav:
+  - Home: index.md
+  - Release Notes: release-notes.md

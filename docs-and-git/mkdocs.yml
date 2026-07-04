@@ -11,6 +11,16 @@ theme:
     - navigation.sections
     - search.suggest
 
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+
 nav:
   - Home: index.md
+  - Getting Started: getting-started.md
+  - User Guide:
+    - Dashboard: user-guide/dashboard.md
+  - FAQ: faq.md
   - Release Notes: release-notes.md
